@@ -1,0 +1,25 @@
+# This is the root file, so you don't need to search for other `.editorconfig` files higher up in the folder tree
+root = true
+
+# The following options are applied to all files
+[*]
+
+# Encoding
+charset = utf-8
+
+# Unix-style line endings
+end_of_line = lf
+
+# Ensure non-empty files end with a newline
+insert_final_newline = true
+
+# Remove trailing whitespace
+trim_trailing_whitespace = true
+
+# Use spaces for indentation
+indent_style = space
+
+[*.py]
+
+# Use 4 spaces per indentation level (PEP 8)
+indent_size = 4
