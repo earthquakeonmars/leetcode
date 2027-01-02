@@ -6,3 +6,6 @@ dependencies = [
     "mypy>=2.5.0",
     "ruff>=0.17.8",
 ]
+
+[tool.mypy]
+strict = true
